@@ -1,0 +1,13 @@
+student_id,name,enrollment_no,year,outstation,in_priority_window,extra_criterion,preferred_sharing,application_no,status
+S001,Aarav Sharma,E2026001,1,yes,yes,no,2,1,allocated
+S002,Priya Singh,E2026002,1,yes,yes,yes,3,2,allocated
+S003,Rohan Verma,E2025010,2,no,no,no,2,3,waiting
+S004,Ananya Gupta,E2026003,1,no,yes,no,3,4,allocated
+S005,Karan Mehta,E2024021,3,yes,no,no,4,5,allocated
+S006,Neha Yadav,E2026004,1,yes,yes,no,2,6,allocated
+S007,Vikram Rao,E2025011,2,yes,yes,yes,3,7,allocated
+S008,Sneha Jain,E2026005,1,no,no,no,2,8,allocated
+S009,Mohit Kumar,E2024022,3,no,yes,no,4,9,waiting
+S010,Isha Kapoor,E2026006,1,yes,no,yes,3,10,allocated
+S011,Hjfvhj,7578,2,yes,yes,yes,3,11,allocated
+S012,Ff,7687856,3,yes,yes,yes,3,12,allocated
